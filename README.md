@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm **Ashwin**
 
-🚨 **Jr. Cybersecurity Analyst** | 🔴 **Red Teamer** | 🐞 **Bug Hunter** | 📡 **IoT & Hardware Security Researcher** | 🎓 **Mentor**
+🚨 **Cybersecurity Analyst** | 🔴 **Red Teamer** | 🐞 **Bug Hunter** | 📡 **IoT & Hardware Security Researcher** | 🎓 **Mentor**
 
 I build and research **offensive security tools** for real-world penetration testing, red teaming, and hardware-based attack simulations.  
 
